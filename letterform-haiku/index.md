@@ -34,16 +34,12 @@ Here is the letter from behind.
 
 ## Haiku - choice of the words
 
-Needle - sharp, steel, small, thin, cold, sting
-
-Yarn - soft, white, long, warm, useful
-
+Needle - sharp, steel, small, thin, cold, sting  
+Yarn - soft, white, long, warm, useful  
 Process - repetitive, calming, poetic, old-fashioned, romantic
 
 ### The result:
 
-Sting from front to back,
-
-Let the soft path show you love,
-
+Sting from front to back,  
+Let the soft path show you love,  
 opposites attract.
