@@ -4,8 +4,6 @@ Embroidered cursive letter J.
 
 Veronika Hrazdirová
 
-[Letterform process presentation (PDF)](name of pdf.)
-
 Cursive letter done by a needle and string of yarn looks like secret old-fashioned way how to show love.
 
 ![Red piece of fabric with a sketched letter](img/pic1.jpeg)
